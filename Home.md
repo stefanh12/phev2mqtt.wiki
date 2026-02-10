@@ -1,4 +1,4 @@
-# phev2mqtt Wiki
+# Wiki
 
 Welcome to the **phev2mqtt** wiki! This is a comprehensive MQTT gateway for Mitsubishi Outlander PHEV vehicles with Home Assistant integration and advanced WiFi management features.
 
