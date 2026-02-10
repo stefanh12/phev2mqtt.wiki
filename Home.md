@@ -2,23 +2,6 @@
 
 Welcome to the **phev2mqtt** wiki! This is a comprehensive MQTT gateway for Mitsubishi Outlander PHEV vehicles with Home Assistant integration and advanced WiFi management features.
 
-## Quick Links
-
-### Getting Started
-- **[Installation](Installation)** - Docker and Unraid setup instructions
-- **[Configuration](Configuration)** - Complete configuration reference
-- **[Quick Start Guide](Quick-Start)** - Get up and running in minutes
-
-### Integration & Features
-- **[Home Assistant Integration](Home-Assistant-Integration)** - Automatic discovery and setup
-- **[MikroTik Integration](MikroTik-Integration)** - WiFi bridge management with RouterOS
-- **[WiFi Management](WiFi-Management)** - Power saving and connection optimization
-
-### Advanced Topics
-- **[Development](Development)** - Contributing and local development setup
-- **[Protocol Documentation](Protocol-Documentation)** - PHEV communication protocol details
-- **[Security Best Practices](Security-Best-Practices)** - Securing your installation
-- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 
 ## Project Overview
 
